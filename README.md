@@ -22,39 +22,40 @@ macStat Pro, macOS işletim sistemli bilgisayarlar için geliştirilmiş, donan�
 
 Projenin çalışabilmesi için gerekli kütüphaneleri yükleyin:
 
-```bash
 pip3 install customtkinter psutil matplotlib pillow
 
 Ardından uygulamayı terminal üzerinden doğrudan başlatabilirsiniz:
 
 python3 macstat.py
 
+## 🍏 Mac Uygulaması (.app) Olarak Derleme
 
-🍏 Mac Uygulaması (.app) Olarak Derleme
-Projeyi Python bağımlılığı olmadan, çift tıklanabilir bağımsız bir macOS uygulaması haline getirmek isterseniz pyinstaller kullanabilirsiniz. Proje dizininde şu komutu çalıştırmanız yeterlidir:
+Projeyi Python bağımlılığı olmadan, çift tıklanabilir bağımsız bir macOS uygulaması haline getirmek isterseniz `pyinstaller` kullanabilirsiniz. Proje dizininde şu komutu çalıştırmanız yeterlidir:
 
 pyinstaller --noconfirm --onedir --windowed --icon="macstat.icns" "macstat.py"
 
-Derleme tamamlandıktan sonra dist klasörü içerisinde oluşan macstat.app uygulamasını kullanabilirsiniz.
+*Derleme tamamlandıktan sonra `dist` klasörü içerisinde oluşan `macstat.app` uygulamasını kullanabilirsiniz.*
 
-⚠️ Yetkilendirme (Sudo) Hakkında Önemli Not
-Apple'ın güvenlik mimarisi gereği, SMC donanım sensörlerinden (CPU/GPU Sıcaklığı, Fan RPM vb.) anlık veri okuyabilmek için sistemdeki powermetrics aracının root (sudo) yetkisiyle çalışması gerekmektedir.
+## ⚠️ Yetkilendirme (Sudo) Hakkında Önemli Not
 
-Uygulama ilk açıldığında macOS'in kendi yerel ve güvenli penceresi üzerinden sadece bir kereliğine sistem şifrenizi ister.
+Apple'ın güvenlik mimarisi gereği, SMC donanım sensörlerinden (CPU/GPU Sıcaklığı, Fan RPM vb.) anlık veri okuyabilmek için sistemdeki `powermetrics` aracının root (sudo) yetkisiyle çalışması gerekmektedir.
 
-Girdiğiniz şifre sadece o oturum boyunca arka planda komutlara yetki vermek amacıyla RAM üzerinde tutulur; kesinlikle hiçbir yere kaydedilmez veya dışarı aktarılmaz.
+- Uygulama ilk açıldığında macOS'in kendi yerel ve güvenli penceresi üzerinden sadece bir kereliğine sistem şifrenizi ister.
+- Girdiğiniz şifre sadece o oturum boyunca arka planda komutlara yetki vermek amacıyla RAM üzerinde tutulur; kesinlikle hiçbir yere kaydedilmez veya dışarı aktarılmaz.
+- Eğer şifre girmeyi reddederseniz uygulama çökmeksizin ağ verilerini (Download/Upload) göstermeye devam eder, sadece donanım sıcaklık sensörleri sıfır (0) olarak kalır.
 
-Eğer şifre girmeyi reddederseniz uygulama çökmeksizin ağ verilerini (Download/Upload) göstermeye devam eder, sadece donanım sıcaklık sensörleri sıfır (0) olarak kalır.
+## 📸 Ekran Görüntüleri
 
-📸 Ekran Görüntüleri
-https://www.mehmetsalkim.com.tr/github/macstat.png
+![macStat Pro Ekran Görüntüsü](https://www.mehmetsalkim.com.tr/github/macstat.png)
 
-🤝 Katkıda Bulunma
+## 🤝 Katkıda Bulunma
+
 Bu proje açık kaynaklıdır (Open Source). Kodu geliştirmek, hata bildirmek veya yeni donanım sensörleri eklemek isterseniz lütfen bir Pull Request oluşturmaktan veya Issue açmaktan çekinmeyin. Fikirleriniz ve katkılarınız değerlidir.
 
-👨‍💻 Geliştirici
-Mehmet SALKIM 🌐 mehmetsalkim.com.tr
+## 👨‍💻 Geliştirici
 
-✉️ mehmetsalkim@gmail.com
+**Mehmet SALKIM** 🌐 [mehmetsalkim.com.tr](https://www.mehmetsalkim.com.tr)  
+✉️ [mehmetsalkim@gmail.com](mailto:mehmetsalkim@gmail.com)
 
-Copyright © 2026 mehmetsalkim.com.tr - Tüm Hakları Saklıdır.
+---
+*Copyright © 2026 mehmetsalkim.com.tr - Tüm Hakları Saklıdır.*
