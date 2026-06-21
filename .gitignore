@@ -1,0 +1,18 @@
+# PyInstaller ve Derleme Dosyaları (GitHub'a gitmemeli)
+build/
+dist/
+*.spec
+
+# Python Önbellek Dosyaları
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+
+# macOS Sistem Dosyaları
+.DS_Store
+.AppleDouble
+.LSOverride
